@@ -1,0 +1,15 @@
+{
+  "_comment": "SIMULATED sample CA/certificate config, hand-written to demo the auditor. Not an exported OCI object.",
+  "ca": {
+    "config_type": "ROOT_CA_GENERATED_INTERNALLY",
+    "signing_algorithm": "SHA256_WITH_RSA",
+    "subject": {"common_name": "Example Internal Root CA", "organization": "Example"},
+    "validity_years": 10
+  },
+  "leaf": {
+    "config_type": "ISSUED_BY_INTERNAL_CA",
+    "subject": {"common_name": "app.example.com"},
+    "validity_days": 365,
+    "issuer": "root"
+  }
+}
