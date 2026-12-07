@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and fill in. Never commit terraform.tfvars.
+region                  = "ap-mumbai-1"
+tenancy_ocid            = "ocid1.tenancy.oc1..example"
+compartment_ocid        = "ocid1.compartment.oc1..example"
+alarm_email             = "you@example.com"
+ca_common_name          = "Example Internal Root CA"
+leaf_common_name        = "app.example.com"
+leaf_validity_not_after = "2027-01-01T00:00:00Z"
